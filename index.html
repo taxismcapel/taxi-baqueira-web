@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taxis Baqueira Manuel Capel</title>
+<meta name="claude:search" content="Web de un servicio de taxi de montaña, en español, inglés y francés, con una gran foto de cumbres nevadas bajo un cielo azul intenso. El visitante ve los servicios, los destinos habituales y rellena un formulario de reserva que prepara un mensaje de WhatsApp. Estilo de señalización alpina, con letras condensadas, azul cielo, blanco nieve y rojo de baliza de pista.">
+<meta name="description" content="Taxi en Baqueira y el Val d'Aran. Servicio 24 horas, todos los días, vehículos de hasta 7 plazas. Reserva por WhatsApp o teléfono. Taxi in Baqueira, 24/7. Taxi à Baqueira, 24h/24.">
+<meta property="og:title" content="Taxis Baqueira Manuel Capel">
+<meta property="og:description" content="Taxi en Baqueira y el Val d'Aran, 24 horas. Traslados a aeropuertos de Toulouse y Barcelona, AVE de Lleida y viajes largos. Hasta 7 plazas.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://www.taxi-baqueira.com/img/paisaje.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TaxiService","name":"Taxis Baqueira Manuel Capel","telephone":"+34659903884","email":"taxismcapel@gmail.com","url":"https://www.taxi-baqueira.com","areaServed":["Baqueira","Naut Aran","Val d'Aran"],"address":{"@type":"PostalAddress","addressLocality":"Baqueira","addressRegion":"Lleida","addressCountry":"ES"},"openingHours":"Mo-Su 00:00-23:59","sameAs":["https://instagram.com/taxi_baqueira/"]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: claro, cercano y de fiar, como un taxista de montaña.
+   IDEA: la señalización de una estación de esquí: balizas de pista, carteles de dirección.
+   PICTURE: foto real de las cumbres nevadas del Val d'Aran bajo cielo azul intenso.
+   COLOUR and TYPE: azul cielo de alta montaña #0a2f7a dominante, blanco nieve, rojo baliza #e0363a; Barlow Condensed + Barlow.
+   LAYOUT: portada a pantalla completa con la escena, bandas a todo lo ancho, reserva en una columna tranquila. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f8fb,#0b1322);--ink:light-dark(#101f3a,#e8eef8);--soft:light-dark(#4a5a73,#a9b6cc);--pine:#0a2f7a;--pine2:light-dark(#e7eef8,#111d33);--red:#e0363a;--card:light-dark(#fff,#13203a);--line:light-dark(#d3deee,#22314f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.5vw,48px)}h3{font-size:24px}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:17px}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.red{background:var(--red);color:#fff}.ghost{border-color:currentColor}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:var(--pine);color:#fff}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px 16px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{font:700 24px/1 "Barlow Condensed",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:14px;height:14px;background:var(--red);border-radius:2px;transform:rotate(45deg)}
+nav ul{display:flex;gap:4px 20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{text-decoration:none;opacity:.9;font-weight:500;padding:8px 0;display:inline-block}nav ul a:hover{opacity:1;text-decoration:underline}
+.right{display:flex;align-items:center;gap:12px}
+.lang{display:flex;border:1px solid rgba(255,255,255,.35);border-radius:6px;overflow:hidden}
+.lang button{background:none;border:0;color:#fff;font:600 15px Barlow,sans-serif;min-width:44px;min-height:42px;cursor:pointer;opacity:.75}
+.lang button[aria-pressed=true]{background:#fff;color:var(--pine);opacity:1}
+@media(max-width:900px){nav ul{display:none}}
+@media(max-width:420px){.right .btn{display:none}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#inicio"><i></i>Taxis Baqueira</a>
+  <ul><li><a href="#servicios" data-t="nServ">Servicios</a></li><li><a href="#destinos" data-t="nDest">Destinos</a></li><li><a href="#nosotros" data-t="nAbout">Quiénes somos</a></li><li><a href="#reservar" data-t="nBook">Reservar</a></li><li><a href="#contacto" data-t="nCont">Contacto</a></li></ul>
+  <div class="right">
+    <div class="lang" role="group" aria-label="Idioma / Language / Langue"><button data-l="es">ES</button><button data-l="en">EN</button><button data-l="fr">FR</button></div>
+    <a class="btn red" href="tel:+34659903884" style="min-height:42px">659 90 38 84</a>
+  </div>
+</div></nav>
+
+<style>
+.hero{position:relative;color:#fff;overflow:hidden;background:linear-gradient(180deg,#00258e 0%,#00459f 45%,#0061be 100%);padding-bottom:calc(40.76vw * .72)}
+.hero::before{content:'';position:absolute;left:0;right:0;bottom:0;height:40.76vw;background:url(img/paisaje.jpg) center bottom/100% auto no-repeat;-webkit-mask-image:linear-gradient(transparent,#000 16%);mask-image:linear-gradient(transparent,#000 16%)}
+@media(max-width:700px){.hero::before{background-image:url(img/paisaje-movil.jpg);height:72vw;background-size:auto 100%;background-position:40% bottom}.hero{padding-bottom:calc(72vw * .7)}}
+.hero .txt{position:relative;z-index:2;width:100%;max-width:1240px;margin:0 auto;padding:clamp(40px,7vw,96px) max(5vw,16px) 24px}
+.hero h1{font-size:clamp(44px,7vw,84px);max-width:13ch}
+.hero p{font-size:clamp(18px,2vw,21px);max-width:34em;color:#e4ecfb;margin:18px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .ghost{color:#fff}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;padding:0;list-style:none}
+.badges li{background:rgba(0,30,100,.35);backdrop-filter:blur(4px);padding:6px 14px;border-radius:4px;font-weight:600;font-size:15px}
+</style>
+<header class="hero" id="inicio">
+  <div class="txt">
+    <h1 data-t="h1">Tu taxi en Baqueira y el Val d'Aran</h1>
+    <p data-t="hp">Transporte de confianza y comodidad, todos los días del año y a cualquier hora. Viajes cortos y largos, en vehículos de hasta 7 plazas.</p>
+    <div class="cta">
+      <a class="btn red" href="#reservar" data-t="hBook">Reservar viaje</a>
+      <a class="btn ghost" href="tel:+34659903884"><span><span data-t="hCall">Llamar</span>: +34 659 90 38 84</span></a>
+    </div>
+    <ul class="badges"><li data-t="b1">24 horas · 365 días</li><li data-t="b2">Hasta 7 pasajeros</li><li data-t="b3">Corta y larga distancia</li></ul>
+  </div>
+</header>
+
+<style>
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px;margin-top:32px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:24px}
+.card svg{width:44px;height:44px;margin-bottom:12px}
+.card p{color:var(--soft);margin:8px 0 0}
+.lead{color:var(--soft);max-width:40em;margin:12px 0 0}
+</style>
+<section class="band" id="servicios"><div class="wrap">
+  <h2 data-t="sT">Servicios</h2>
+  <p class="lead" data-t="sL">Conductores con experiencia en la carretera de montaña, en invierno y en verano.</p>
+  <div class="grid4">
+    <div class="card"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="19" fill="none" stroke="#e0363a" stroke-width="3"/><path d="M22 10 V22 L30 27" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/></svg><h3 data-t="s1">Servicio 24/7</h3><p data-t="s1p">Disponibles todos los días del año, de día y de noche.</p></div>
+    <div class="card"><svg viewBox="0 0 44 44"><g fill="currentColor"><circle cx="12" cy="14" r="5"/><circle cx="32" cy="14" r="5"/><circle cx="22" cy="11" r="5" fill="#e0363a"/><path d="M3 36 Q3 22 12 22 Q21 22 21 36Z M23 36 Q23 22 32 22 Q41 22 41 36Z"/></g></svg><h3 data-t="s2">Grupos y familias</h3><p data-t="s2p">Vehículos de hasta 7 plazas, preparados para la nieve y con sitio para todo el equipaje.</p></div>
+    <div class="card"><svg viewBox="0 0 44 44"><path d="M6 38 C14 26 30 30 38 8" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="5 4"/><circle cx="6" cy="38" r="4" fill="currentColor"/><path d="M38 2 L44 10 H32Z" fill="#e0363a"/></svg><h3 data-t="s3">Corta y larga distancia</h3><p data-t="s3p">Desde un trayecto rápido por el valle hasta viajes a destinos lejanos.</p></div>
+    <div class="card"><svg viewBox="0 0 44 44"><path d="M4 40 L40 4" stroke="currentColor" stroke-width="3"/><path d="M10 40 L44 8" stroke="#e0363a" stroke-width="3"/><path d="M2 30 L14 42" stroke="currentColor" stroke-width="3"/></svg><h3 data-t="s4">Esquiadores</h3><p data-t="s4p">Traslados a pistas y alojamientos, con sitio de sobra para esquís, botas y maletas.</p></div>
+  </div>
+</div></section>
+
+
+<style>
+#destinos{background:var(--pine2)}
+.signs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:28px}
+.sign{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--pine);color:#fff;border-radius:6px;padding:14px 18px;font:600 22px/1.1 "Barlow Condensed",sans-serif;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 50%,calc(100% - 18px) 100%,0 100%)}
+.sign small{font:500 15px/1.2 Barlow,sans-serif;opacity:.8;padding-right:14px;text-align:right;flex:0 1 auto;max-width:45%}
+.note{font-size:14px;color:var(--soft);margin-top:16px}
+</style>
+<section class="band" id="destinos"><div class="wrap">
+  <h2 data-t="dT">Destinos habituales</h2>
+  <p class="lead" data-t="dL">Especialistas en traslados largos desde Baqueira: aeropuertos, estaciones de AVE y cualquier ciudad. Pide precio sin compromiso.</p>
+  <div class="signs" id="signs"></div>
+  <p class="note" data-t="dN">Precios según trayecto y horario: consúltanos por teléfono o WhatsApp.</p>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+@media(max-width:800px){.two{grid-template-columns:minmax(0,1fr)}}
+.two ul{padding-left:20px;margin:16px 0 0}.two li{margin:6px 0}
+.photo{display:block;width:100%;height:auto;max-height:640px;object-fit:cover;border-radius:12px;box-shadow:0 18px 40px -18px rgba(0,30,90,.45)}
+</style>
+<section class="band" id="nosotros"><div class="wrap two">
+  <div>
+    <h2 data-t="aT">Quiénes somos</h2>
+    <p class="lead" data-t="aL">Somos Taxis Baqueira Manuel Capel, un servicio de taxi fiable y cómodo en la zona de Baqueira, Naut Aran. Nuestros conductores conocen bien el valle y trabajan con un objetivo: que llegues a tu destino tranquilo, seguro y a tiempo.</p>
+    <ul><li data-t="a1">Seguridad y comodidad en todo el trayecto</li><li data-t="a2">Puntualidad, también con nieve</li><li data-t="a3">Trato cercano</li></ul>
+  </div>
+  <img class="photo" src="img/taxis-montana.jpg" width="1200" height="1285" loading="lazy" alt="Los taxis de Taxis Baqueira en la carretera de montaña, con el valle nevado al fondo">
+</div></section>
+
+<style>
+#reservar{background:var(--pine);color:#fff}
+.rgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;margin-top:28px}
+@media(max-width:860px){.rgrid{grid-template-columns:minmax(0,1fr)}}
+.form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.form .full{grid-column:1/-1}
+@media(max-width:560px){.form{grid-template-columns:minmax(0,1fr)}}
+label{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+input,select,textarea{width:100%;min-height:48px;padding:10px 12px;font:16px Barlow,sans-serif;border-radius:6px;border:1px solid #7088b8;background:#fff;color:#101f3a}
+textarea{min-height:90px;resize:vertical}
+.preview{background:rgba(255,255,255,.1);border-radius:8px;padding:14px 16px;white-space:pre-wrap;font-size:15px;color:#e6edfa}
+#reservar .lead{color:#dbe5f7}
+.err{color:#ffd0d0;font-size:15px;min-height:1.2em}
+.hint{font-size:14px;color:#c3d2ee;margin:6px 0 0}
+.how{background:rgba(255,255,255,.08);border-radius:12px;padding:26px 24px}
+.how h3{font-size:26px}
+.how ol{list-style:none;margin:18px 0 0;padding:0;counter-reset:s}
+.how li{counter-increment:s;position:relative;padding:0 0 18px 52px;color:#dbe5f7}
+.how li b{display:block;color:#fff;font-size:17px}
+.how li::before{content:counter(s);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:700 20px "Barlow Condensed",sans-serif}
+.how .call{border-top:1px solid rgba(255,255,255,.2);padding-top:18px;margin-top:4px}
+.how .call a{display:block;font:700 30px/1.1 "Barlow Condensed",sans-serif;color:#fff;text-decoration:none;margin-top:4px;white-space:nowrap}
+</style>
+<section class="band" id="reservar"><div class="wrap">
+  <h2 data-t="rT">Reserva tu viaje</h2>
+  <p class="lead" data-t="rL">Rellena los datos y pulsa el botón: se abrirá WhatsApp con tu reserva ya escrita. Te confirmamos lo antes posible.</p>
+  <div class="rgrid">
+  <form class="form" id="f" novalidate>
+    <div><label for="nombre" data-t="lName">Nombre</label><input id="nombre" autocomplete="name"></div>
+    <div><label for="pax" data-t="lPax">Personas</label><select id="pax"></select></div>
+    <div><label for="fecha" data-t="lDate">Fecha</label><input id="fecha" type="date"></div>
+    <div><label for="hora" data-t="lTime">Hora de recogida</label><input id="hora" type="time"></div>
+    <div class="full"><label for="origen" data-t="lFrom">Lugar de recogida</label><input id="origen" data-tp="pFrom" placeholder="Hotel, dirección o punto de encuentro"></div>
+    <div class="full"><label for="destino" data-t="lTo">Destino</label><input id="destino" data-tp="pTo" placeholder="A dónde vas"></div>
+    <div class="full"><label for="vuelo" data-t="lFlight">Nº de vuelo o tren (opcional)</label><input id="vuelo" data-tp="pFlight" placeholder="Para esperarte aunque llegues con retraso"></div>
+    <div class="full"><label for="notas" data-t="lNotes">Equipaje, esquís, silla de bebé… (opcional)</label><textarea id="notas"></textarea><p class="hint" data-t="rH">El vehículo se asigna según el número de pasajeros y el equipaje.</p></div>
+    <div class="full"><label data-t="lMsg">Tu mensaje</label><div class="preview" id="pv"></div></div>
+    <div class="full"><p class="err" id="err" role="status"></p><a class="btn red" id="wa" href="https://wa.me/34659903884" data-t="rBtn">Enviar reserva por WhatsApp</a><p class="hint"><span data-t="rPriv">Tus datos solo se usan para gestionar tu reserva.</span> <a href="#privacidad" data-t="fPriv">Política de privacidad</a></p></div>
+  </form>
+  <aside class="how">
+    <h3 data-t="hwT">Cómo funciona</h3>
+    <ol>
+      <li><b data-t="hw1">Envías tu reserva</b><span data-t="hw1p">Por WhatsApp, con todos los datos del viaje.</span></li>
+      <li><b data-t="hw2">Te la confirmamos</b><span data-t="hw2p">Te respondemos con la confirmación y el precio.</span></li>
+      <li><b data-t="hw3">Te recordamos el viaje</b><span data-t="hw3p">El día antes te escribimos para confirmar que todo sigue en pie.</span></li>
+    </ol>
+    <div class="call"><span data-t="hwC">¿Prefieres llamar? Estamos 24 horas:</span><a href="tel:+34659903884">+34 659 90 38 84</a></div>
+  </aside>
+  </div>
+</div></section>
+
+<style>
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px;margin-top:28px}
+.contact .card a{font-weight:600;overflow-wrap:anywhere}
+footer{background:#071a44;color:#b9c6e0;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;padding:28px max(5vw,16px)}
+footer a{color:#fff;display:inline-block;padding:6px 0}
+</style>
+<section class="band" id="contacto"><div class="wrap">
+  <h2 data-t="cT">Contacto</h2>
+  <div class="contact">
+    <div class="card"><h3 data-t="c1">Teléfono y WhatsApp</h3><p><a href="tel:+34659903884">+34 659 90 38 84</a><br><a href="https://wa.me/34659903884" data-t="c1w">Escribir por WhatsApp</a></p></div>
+    <div class="card"><h3>Email</h3><p><a href="mailto:taxismcapel@gmail.com">taxismcapel@gmail.com</a></p></div>
+    <div class="card"><h3>Instagram</h3><p><a href="https://instagram.com/taxi_baqueira/">@taxi_baqueira</a></p></div>
+    <div class="card"><h3 data-t="c4">Dónde estamos</h3><p>Baqueira, Naut Aran (Val d'Aran, Lleida)</p></div>
+  </div>
+</div></section>
+
+<style>
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:20;display:flex;align-items:center;gap:8px;background:#1fa855;color:#fff;text-decoration:none;font-weight:600;border-radius:30px;padding:0 18px 0 14px;min-height:52px;box-shadow:0 8px 24px -6px rgba(0,0,0,.4)}
+.fab svg{width:26px;height:26px}
+@media(max-width:480px){.fab span{display:none}.fab{padding:0;width:56px;justify-content:center}}
+</style>
+<a class="fab" href="#reservar" aria-label="WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.3.6 4.4 1.7 6.3L3 29l7.4-2c1.8 1 3.8 1.5 5.6 1.5 7 0 12.6-5.6 12.6-12.5S23 3 16 3zm0 22.8c-1.8 0-3.6-.5-5.1-1.4l-.4-.2-4.4 1.2 1.2-4.3-.3-.4c-1-1.6-1.5-3.4-1.5-5.2C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.3S21.8 25.8 16 25.8zm5.8-7.7c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1.1 2.9 1.2 3.1 2.1 3.2 5.1 4.5c1.9.8 2.6.9 3.6.7.6-.1 1.9-.8 2.1-1.5s.3-1.3.2-1.5-.3-.2-.6-.3z"/></svg><span data-t="fab">Reservar por WhatsApp</span></a>
+
+<style>
+.legal{display:none;position:fixed;inset:0;z-index:50;overflow-y:auto;background:var(--bg);color:var(--ink)}
+.legal:target{display:block}
+.legal .doc{max-width:760px;margin:0 auto;padding:28px max(5vw,16px) 64px}
+.legal .back{position:sticky;top:0;display:flex;justify-content:flex-end;padding:12px max(5vw,16px);background:var(--pine)}
+.legal .back a{color:#fff;font-weight:600;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 16px;border:2px solid #fff;border-radius:6px}
+.legal h2{margin-bottom:6px}.legal h3{font-size:22px;margin:28px 0 6px}
+.legal p,.legal li{color:var(--soft)}.legal ul{padding-left:20px}
+.legal dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 18px;margin:16px 0}.legal dt{font-weight:600}.legal dd{margin:0;color:var(--soft);overflow-wrap:anywhere}
+@media(max-width:520px){.legal dl{grid-template-columns:minmax(0,1fr)}.legal dd{margin-bottom:8px}}
+.legal .upd{font-size:14px}
+</style>
+<section class="legal" id="aviso-legal" aria-label="Aviso legal">
+  <div class="back"><a href="#inicio">✕ Cerrar</a></div>
+  <div class="doc">
+    <h2>Aviso legal</h2>
+    <p class="upd">Última actualización: diciembre de 2026</p>
+    <h3>1. Titular de la web</h3>
+    <p>En cumplimiento del artículo 10 de la Ley 34/2002, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa de los datos del titular de este sitio web:</p>
+    <dl>
+      <dt>Titular</dt><dd>Manuel Capel Mola</dd>
+      <dt>Nombre comercial</dt><dd>Taxis Baqueira Manuel Capel</dd>
+      <dt>NIF</dt><dd>41095358Q</dd>
+      <dt>Domicilio</dt><dd>Calle Santa Eulàlia, 2 · 25598 Unha, Naut Aran (Lleida)</dd>
+      <dt>Teléfono</dt><dd>+34 659 90 38 84</dd>
+      <dt>Email</dt><dd>taxismcapel@gmail.com</dd>
+      <dt>Actividad</dt><dd>Servicio de transporte de viajeros en taxi</dd>
+    </dl>
+    <h3>2. Objeto</h3>
+    <p>Este sitio web informa sobre los servicios de taxi del titular y permite a los usuarios preparar una solicitud de reserva que se envía por WhatsApp. El uso de la web atribuye la condición de usuario e implica la aceptación de este aviso legal.</p>
+    <h3>3. Reservas y precios</h3>
+    <p>El formulario de la web no realiza reservas por sí mismo: prepara un mensaje que el usuario envía por WhatsApp. La reserva solo queda confirmada cuando el titular responde confirmándola. Los precios se informan en cada caso según el trayecto y el horario.</p>
+    <h3>4. Propiedad intelectual</h3>
+    <p>Los textos, fotografías, diseño y demás contenidos de esta web pertenecen a su titular o se usan con autorización. No se permite su reproducción, distribución o modificación sin permiso previo y por escrito.</p>
+    <h3>5. Responsabilidad</h3>
+    <p>El titular procura que la información de la web sea correcta y esté actualizada, pero no se hace responsable de errores puntuales ni de las interrupciones del servicio por causas técnicas. Tampoco responde del contenido de las webs de terceros enlazadas desde aquí, como WhatsApp o Instagram.</p>
+    <h3>6. Legislación aplicable</h3>
+    <p>Este aviso legal se rige por la legislación española. Para cualquier controversia, las partes se someten a los juzgados y tribunales que correspondan conforme a la ley.</p>
+  </div>
+</section>
+<section class="legal" id="privacidad" aria-label="Política de privacidad">
+  <div class="back"><a href="#inicio">✕ Cerrar</a></div>
+  <div class="doc">
+    <h2>Política de privacidad</h2>
+    <p class="upd">Última actualización: diciembre de 2026</p>
+    <h3>1. Responsable del tratamiento</h3>
+    <p>Manuel Capel Mola (Taxis Baqueira Manuel Capel), NIF 41095358Q, Calle Santa Eulàlia, 2 · 25598 Unha, Naut Aran (Lleida). Email: taxismcapel@gmail.com · Teléfono: +34 659 90 38 84.</p>
+    <h3>2. Qué datos tratamos</h3>
+    <p>Los que nos facilitas al pedir o reservar un taxi por WhatsApp, teléfono, email o Instagram: nombre, número de teléfono, fecha y hora del viaje, lugares de recogida y destino, número de pasajeros, número de vuelo o tren y las observaciones que añadas (equipaje, esquís, silla de bebé…). No te pedimos datos que no sean necesarios para el servicio.</p>
+    <h3>3. Para qué los usamos</h3>
+    <ul>
+      <li>Gestionar tu reserva: confirmarla, organizar el servicio y asignar el vehículo.</li>
+      <li>Contactarte sobre el viaje, incluido un recordatorio el día anterior.</li>
+      <li>Responder a tus consultas y presupuestos.</li>
+      <li>Cumplir nuestras obligaciones legales, contables y fiscales.</li>
+    </ul>
+    <p>No usamos tus datos para enviarte publicidad ni tomamos decisiones automatizadas sobre ti.</p>
+    <h3>4. Base legal</h3>
+    <p>La ejecución del servicio que nos solicitas o de las medidas previas a contratarlo (art. 6.1.b del RGPD) y el cumplimiento de obligaciones legales (art. 6.1.c del RGPD).</p>
+    <h3>5. Cuánto tiempo los guardamos</h3>
+    <p>El tiempo necesario para prestar el servicio y atender cualquier incidencia posterior. Después, solo los conservamos bloqueados durante los plazos que exige la ley (por ejemplo, la normativa fiscal) y luego los eliminamos.</p>
+    <h3>6. Con quién los compartimos</h3>
+    <p>No vendemos ni cedemos tus datos a terceros, salvo obligación legal. Para trabajar usamos proveedores que pueden acceder a ellos solo para prestarnos su servicio: WhatsApp (Meta) para la mensajería, Google para la agenda de reservas y el correo, y el proveedor de alojamiento de esta web. Algunos de ellos pueden tratar datos fuera del Espacio Económico Europeo, con las garantías que exige el RGPD (como el Marco de Privacidad de Datos UE-EE. UU. o cláusulas contractuales tipo).</p>
+    <h3>7. Tus derechos</h3>
+    <p>Puedes pedir el acceso, la rectificación o la supresión de tus datos, la limitación u oposición a su tratamiento y su portabilidad, escribiendo a taxismcapel@gmail.com. Si consideras que no hemos atendido bien tu solicitud, puedes reclamar ante la Agencia Española de Protección de Datos (www.aepd.es).</p>
+    <h3>8. Esta web y las cookies</h3>
+    <p>Esta web no usa cookies de publicidad ni de seguimiento. El formulario de reserva no envía tus datos a ningún servidor: solo prepara el mensaje que tú decides enviar por WhatsApp. La web guarda en tu navegador el idioma que eliges, para recordarlo en tu próxima visita. Para mostrar los tipos de letra, carga fuentes de Google Fonts, por lo que Google puede recibir la dirección IP de tu dispositivo.</p>
+  </div>
+</section>
+<footer><div class="wrap">
+  <span>© <span id="yr"></span> Taxis Baqueira Manuel Capel</span>
+  <span><a href="#aviso-legal" data-t="fLeg">Aviso legal</a> · <a href="#privacidad" data-t="fPriv">Política de privacidad</a></span>
+</div></footer>
+
+<script>
+{
+const T={
+es:{rPriv:"Tus datos solo se usan para gestionar tu reserva.",lFlight:"Nº de vuelo o tren (opcional)",pFlight:"Para esperarte aunque llegues con retraso",hwT:"Cómo funciona",hw1:"Envías tu reserva",hw1p:"Por WhatsApp, con todos los datos del viaje.",hw2:"Te la confirmamos",hw2p:"Te respondemos con la confirmación y el precio.",hw3:"Te recordamos el viaje",hw3p:"El día antes te escribimos para confirmar que todo sigue en pie.",hwC:"¿Prefieres llamar? Estamos 24 horas:",c1w:"Escribir por WhatsApp",fab:"Reservar por WhatsApp",nServ:"Servicios",nDest:"Destinos",nAbout:"Quiénes somos",nBook:"Reservar",nCont:"Contacto",
+h1:"Tu taxi en Baqueira y el Val d'Aran",hp:"Transporte de confianza y comodidad, todos los días del año y a cualquier hora. Viajes cortos y largos, en vehículos de hasta 7 plazas.",hBook:"Reservar viaje",hCall:"Llamar",b1:"24 horas · 365 días",b2:"Hasta 7 pasajeros",b3:"Corta y larga distancia",
+sT:"Servicios",sL:"Conductores con experiencia en la carretera de montaña, en invierno y en verano.",s1:"Servicio 24/7",s1p:"Disponibles todos los días del año, de día y de noche.",s2:"Grupos y familias",s2p:"Vehículos de hasta 7 plazas, preparados para la nieve y con sitio para todo el equipaje.",s3:"Corta y larga distancia",s3p:"Desde un trayecto rápido por el valle hasta viajes a destinos lejanos.",s4:"Esquiadores",s4p:"Traslados a pistas y alojamientos, con sitio de sobra para esquís, botas y maletas.",
+
+dT:"Destinos habituales",dL:"Especialistas en traslados largos desde Baqueira: aeropuertos, estaciones de AVE y cualquier ciudad. Pide precio sin compromiso.",dN:"Precios según trayecto y horario: consúltanos por teléfono o WhatsApp.",
+aT:"Quiénes somos",aL:"Somos Taxis Baqueira Manuel Capel, un servicio de taxi fiable y cómodo en la zona de Baqueira, Naut Aran. Nuestros conductores conocen bien el valle y trabajan con un objetivo: que llegues a tu destino tranquilo, seguro y a tiempo.",a1:"Seguridad y comodidad en todo el trayecto",a2:"Puntualidad, también con nieve",a3:"Trato cercano",aP:"Aquí irá una foto de vuestro taxi o del equipo",
+rT:"Reserva tu viaje",rL:"Rellena los datos y pulsa el botón: se abrirá WhatsApp con tu reserva ya escrita. Te confirmamos lo antes posible.",lName:"Nombre",lPax:"Personas",lDate:"Fecha",lTime:"Hora de recogida",lFrom:"Lugar de recogida",lTo:"Destino",lNotes:"Equipaje, esquís, silla de bebé… (opcional)",rH:"El vehículo se asigna según el número de pasajeros y el equipaje.",lMsg:"Tu mensaje",rBtn:"Enviar reserva por WhatsApp",pFrom:"Hotel, dirección o punto de encuentro",pTo:"A dónde vas",
+cT:"Contacto",c1:"Teléfono y WhatsApp",c4:"Dónde estamos",fLeg:"Aviso legal",fPriv:"Política de privacidad",
+miss:"Falta completar: ",msg:["Hola, quiero reservar un taxi:","Nombre","Fecha","Hora","Personas","Recogida","Destino","Notas","Vuelo/tren"],
+dest:[["Aeropuerto de Toulouse","Blagnac"],["Estación AVE de Lleida","Lleida Pirineus"],["Aeropuerto de Barcelona","El Prat"],["Madrid","Larga distancia"],["Vielha y todo el valle","Val d'Aran"],["Viajes largos a medida","Consúltanos"]]},
+en:{rPriv:"Your details are only used to manage your booking.",lFlight:"Flight or train number (optional)",pFlight:"So we can wait for you even if you are delayed",hwT:"How it works",hw1:"Send your booking",hw1p:"Via WhatsApp, with all the trip details.",hw2:"We confirm it",hw2p:"We reply with the confirmation and the price.",hw3:"We remind you",hw3p:"The day before, we message you to check everything is still on.",hwC:"Prefer to call? We are available 24 hours:",c1w:"Message us on WhatsApp",fab:"Book via WhatsApp",nServ:"Services",nDest:"Destinations",nAbout:"About us",nBook:"Book",nCont:"Contact",
+h1:"Your taxi in Baqueira and the Val d'Aran",hp:"Reliable, comfortable transport every day of the year, at any hour. Short and long trips in vehicles with up to 7 seats.",hBook:"Book a ride",hCall:"Call",b1:"24 hours · 365 days",b2:"Up to 7 passengers",b3:"Short and long distance",
+sT:"Services",sL:"Drivers experienced on mountain roads, in winter and in summer.",s1:"24/7 service",s1p:"Available every day of the year, day and night.",s2:"Groups and families",s2p:"Vehicles with up to 7 seats, ready for snow and with room for all your luggage.",s3:"Short and long distance",s3p:"From a quick ride around the valley to trips to far-away destinations.",s4:"Skiers",s4p:"Transfers to the slopes and your accommodation, with plenty of room for skis, boots and suitcases.",
+
+dT:"Popular destinations",dL:"Specialists in long-distance transfers from Baqueira: airports, high-speed train stations and any city. Ask for a free quote.",dN:"Prices depend on route and time: ask us by phone or WhatsApp.",
+aT:"About us",aL:"We are Taxis Baqueira Manuel Capel, a reliable and comfortable taxi service in the Baqueira area, Naut Aran. Our drivers know the valley well and work towards one goal: getting you to your destination relaxed, safe and on time.",a1:"Safety and comfort throughout the journey",a2:"Punctual, even in the snow",a3:"Friendly, personal service",aP:"A photo of our taxi or team will go here",
+rT:"Book your ride",rL:"Fill in the details and press the button: WhatsApp will open with your booking already written. We will confirm as soon as possible.",lName:"Name",lPax:"Passengers",lDate:"Date",lTime:"Pick-up time",lFrom:"Pick-up point",lTo:"Destination",lNotes:"Luggage, skis, baby seat… (optional)",rH:"The vehicle is assigned according to the number of passengers and luggage.",lMsg:"Your message",rBtn:"Send booking via WhatsApp",pFrom:"Hotel, address or meeting point",pTo:"Where are you going?",
+cT:"Contact",c1:"Phone and WhatsApp",c4:"Where we are",fLeg:"Legal notice",fPriv:"Privacy policy",
+miss:"Please fill in: ",msg:["Hello, I would like to book a taxi:","Name","Date","Time","Passengers","Pick-up","Destination","Notes","Flight/train"],
+dest:[["Toulouse Airport","Blagnac"],["Lleida high-speed train (AVE)","Lleida Pirineus"],["Barcelona Airport","El Prat"],["Madrid","Long distance"],["Vielha and the whole valley","Val d'Aran"],["Custom long-distance trips","Ask us"]]},
+fr:{rPriv:"Vos données servent uniquement à gérer votre réservation.",lFlight:"N° de vol ou de train (facultatif)",pFlight:"Pour vous attendre même en cas de retard",hwT:"Comment ça marche",hw1:"Vous envoyez votre réservation",hw1p:"Par WhatsApp, avec tous les détails du trajet.",hw2:"Nous la confirmons",hw2p:"Nous vous répondons avec la confirmation et le prix.",hw3:"Nous vous rappelons le trajet",hw3p:"La veille, nous vous écrivons pour confirmer que tout est maintenu.",hwC:"Vous préférez appeler ? Disponibles 24 h/24 :",c1w:"Nous écrire sur WhatsApp",fab:"Réserver par WhatsApp",nServ:"Services",nDest:"Destinations",nAbout:"Qui sommes-nous",nBook:"Réserver",nCont:"Contact",
+h1:"Votre taxi à Baqueira et dans le Val d'Aran",hp:"Un transport fiable et confortable, tous les jours de l'année et à toute heure. Trajets courts et longs, en véhicules jusqu'à 7 places.",hBook:"Réserver un trajet",hCall:"Appeler",b1:"24 h/24 · 365 jours",b2:"Jusqu'à 7 passagers",b3:"Courte et longue distance",
+sT:"Services",sL:"Des chauffeurs expérimentés sur les routes de montagne, en hiver comme en été.",s1:"Service 24h/24, 7j/7",s1p:"Disponibles tous les jours de l'année, de jour comme de nuit.",s2:"Groupes et familles",s2p:"Des véhicules jusqu'à 7 places, équipés pour la neige et avec de la place pour tous les bagages.",s3:"Courte et longue distance",s3p:"D'un court trajet dans la vallée jusqu'aux destinations lointaines.",s4:"Skieurs",s4p:"Transferts vers les pistes et votre hébergement, avec beaucoup de place pour les skis, les chaussures et les valises.",
+
+dT:"Destinations fréquentes",dL:"Spécialistes des transferts longue distance depuis Baqueira : aéroports, gares TGV (AVE) et toute ville. Demandez un devis gratuit.",dN:"Tarifs selon le trajet et l'horaire : contactez-nous par téléphone ou WhatsApp.",
+aT:"Qui sommes-nous",aL:"Nous sommes Taxis Baqueira Manuel Capel, un service de taxi fiable et confortable dans la région de Baqueira, Naut Aran. Nos chauffeurs connaissent bien la vallée et n'ont qu'un objectif : vous amener à destination sereinement, en toute sécurité et à l'heure.",a1:"Sécurité et confort pendant tout le trajet",a2:"Ponctualité, même sous la neige",a3:"Un service proche et chaleureux",aP:"Une photo de notre taxi ou de l'équipe sera ici",
+rT:"Réservez votre trajet",rL:"Remplissez les informations et appuyez sur le bouton : WhatsApp s'ouvrira avec votre réservation déjà rédigée. Nous vous confirmons au plus vite.",lName:"Nom",lPax:"Passagers",lDate:"Date",lTime:"Heure de prise en charge",lFrom:"Lieu de prise en charge",lTo:"Destination",lNotes:"Bagages, skis, siège bébé… (facultatif)",rH:"Le véhicule est attribué selon le nombre de passagers et de bagages.",lMsg:"Votre message",rBtn:"Envoyer la réservation par WhatsApp",pFrom:"Hôtel, adresse ou point de rendez-vous",pTo:"Où allez-vous ?",
+cT:"Contact",c1:"Téléphone et WhatsApp",c4:"Où nous trouver",fLeg:"Mentions légales",fPriv:"Politique de confidentialité",
+miss:"Veuillez remplir : ",msg:["Bonjour, je souhaite réserver un taxi :","Nom","Date","Heure","Passagers","Prise en charge","Destination","Remarques","Vol/train"],
+dest:[["Aéroport de Toulouse","Blagnac"],["Gare AVE de Lleida","Lleida Pirineus"],["Aéroport de Barcelone","El Prat"],["Madrid","Longue distance"],["Vielha et toute la vallée","Val d'Aran"],["Longs trajets sur mesure","Nous consulter"]]}
+};
+const $=id=>document.getElementById(id);
+let L='es';
+try{const s=localStorage.getItem('lang');if(T[s])L=s;else{const n=(navigator.language||'es').slice(0,2);if(T[n])L=n}}catch(e){}
+$('pax').innerHTML=[1,2,3,4,5,6,7].map(n=>`<option>${n}</option>`).join('');
+$('yr').textContent=new Date().getFullYear();
+const fmt=d=>{if(!d)return'';const[y,m,dd]=d.split('-');return`${dd}/${m}/${y}`};
+function msg(){
+  const v=k=>$(k).value.trim(),M=T[L].msg;
+  return`${M[0]}\n• ${M[1]}: ${v('nombre')}\n• ${M[2]}: ${fmt(v('fecha'))}\n• ${M[3]}: ${v('hora')}\n• ${M[4]}: ${v('pax')}\n• ${M[5]}: ${v('origen')}\n• ${M[6]}: ${v('destino')}`+(v('vuelo')?`\n• ${M[8]}: ${v('vuelo')}`:'')+(v('notas')?`\n• ${M[7]}: ${v('notas')}`:'');
+}
+function upd(){const m=msg();$('pv').textContent=m;$('wa').href='https://wa.me/34659903884?text='+encodeURIComponent(m)}
+function setLang(l){
+  L=l;const D=T[l];document.documentElement.lang=l;
+  document.querySelectorAll('[data-t]').forEach(el=>{if(D[el.dataset.t])el.textContent=D[el.dataset.t]});
+  document.querySelectorAll('[data-tp]').forEach(el=>{el.placeholder=D[el.dataset.tp]});
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
+  $('signs').innerHTML=D.dest.map(([a,b])=>`<div class="sign">${a}<small>${b}</small></div>`).join('');
+  $('err').textContent='';
+  try{localStorage.setItem('lang',l)}catch(e){}
+  upd();
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+$('f').addEventListener('input',upd);
+$('wa').addEventListener('click',e=>{
+  const miss=['nombre','fecha','hora','origen','destino'].filter(k=>!$(k).value.trim());
+  if(miss.length){e.preventDefault();$('err').textContent=T[L].miss+miss.map(k=>$(k).previousElementSibling.textContent.toLowerCase()).join(', ')+'.';$(miss[0]).focus()}else $('err').textContent='';
+});
+try{const t=new Date();$('fecha').min=`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,'0')}-${String(t.getDate()).padStart(2,'0')}`}catch(e){}
+setLang(L);
+const fab=document.querySelector('.fab');
+function fabUpd(){const vh=innerHeight,h=document.querySelector('.hero').getBoundingClientRect(),r=$('reservar').getBoundingClientRect();fab.style.display=(h.bottom>vh*.4||r.top<vh)?'none':''}
+addEventListener('scroll',fabUpd,{passive:true});addEventListener('resize',fabUpd);fabUpd();
+}
+</script>
+</body>
+</html>
